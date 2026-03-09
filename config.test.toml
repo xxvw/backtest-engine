@@ -1,0 +1,19 @@
+[backtest]
+symbol = "EURUSD"
+timeframe = "H1"
+data_path = "data/EURUSD_H1.csv"
+initial_balance = 10000.0
+output_path = "reports/result.json"
+
+[broker]
+spread_pips = 1.5
+slippage_pips = 0.5
+commission_per_lot = 7.0
+pip_value = 10.0
+leverage = 100.0
+
+[strategy]
+name = "dummy_ma"
+fast_period = 10
+slow_period = 30
+lot = 0.1

@@ -1,0 +1,10 @@
+{
+  "name": "forex-backtest-engine",
+  "version": "0.1.0",
+  "dependencies": [
+    "nlohmann-json",
+    "tomlplusplus",
+    "gtest",
+    { "name": "onnxruntime", "features": [] }
+  ]
+}
